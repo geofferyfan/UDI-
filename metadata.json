@@ -1,0 +1,7 @@
+{
+  "name": "UDI-LINK // Medical Terminal",
+  "description": "A professional UDI medical device scanning terminal with industrial visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
